@@ -1,0 +1,9 @@
+[
+    {
+        "username": "zuleyxa",
+        "password": "1357",
+        "balance": 40.0,
+        "failed_attempts": 0,
+        "lock_until": null
+    }
+]

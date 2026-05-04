@@ -1,0 +1,15 @@
+[
+    {
+        "ts": "2026-05-04 22:37:57.276944",
+        "items": [
+            {
+                "category": "Geyiml\u0259r",
+                "product": "Jeans",
+                "unit": 60.0,
+                "qty": 1,
+                "line_total": 60.0
+            }
+        ],
+        "total": 60.0
+    }
+]
